@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#FFFFFF;color:#181A1F;font-size:16px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;border-bottom:1px solid #E5E8EF}
+.brand{font-weight:800;font-size:22px}.brand .sub{font-weight:500;font-size:14px;color:#5B6170;margin-left:8px}
+.who{display:flex;gap:10px;align-items:center}
+main{padding:20px 24px}
+.card{background:#F3F5F9;border-radius:22px;padding:20px}
+.card.blue{background:#EEF3FC}
+.narrow{max-width:420px;margin:40px auto}
+.hidden{display:none!important}
+h1{font-size:24px;margin:0 0 8px}h2{font-size:20px;margin:0 0 10px}h3{font-size:17px;margin:16px 0 8px}
+label{display:block;margin:10px 0;font-weight:600}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid #C9CFDB;border-radius:12px;width:100%;background:#fff}
+input.small{width:90px;display:inline-block}
+textarea{min-height:90px}
+button{font:inherit;border:0;border-radius:14px;padding:12px 18px;cursor:pointer;font-weight:700}
+button.primary{background:#2563EB;color:#fff}
+button.secondary{background:#181A1F;color:#fff}
+button.ghost{background:#fff;color:#181A1F;border:1px solid #C9CFDB}
+button.danger{background:#fff;color:#B42318;border:1px solid #F1B5AE}
+button:disabled{opacity:.45;cursor:not-allowed}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tab{background:#F3F5F9;color:#181A1F}.tab.active{background:#2563EB;color:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters button{background:#F3F5F9;color:#181A1F;padding:8px 14px}
+.filters button.active{background:#181A1F;color:#fff}
+.split{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:16px}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.list{display:flex;flex-direction:column;gap:8px}
+.item{background:#F3F5F9;border-radius:20px;padding:14px;cursor:pointer;border:2px solid transparent}
+.item.sel{border-color:#2563EB;background:#EEF3FC}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:700;background:#fff;border:1px solid #C9CFDB;margin-right:4px}
+.badge.blue{background:#2563EB;color:#fff;border-color:#2563EB}
+.badge.warn{background:#FFF4E5;color:#9A5B00;border-color:#F5C98B}
+.badge.red{background:#FDECEA;color:#B42318;border-color:#F1B5AE}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.hint{color:#5B6170;font-size:14px}
+.err{color:#B42318;font-weight:700}
+.ok{color:#146C2E;font-weight:700}
+.warnbox{background:#FFF4E5;border-radius:16px;padding:12px;margin:8px 0;color:#7A4700}
+.box{background:#fff;border-radius:18px;padding:14px;margin:10px 0}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden}
+td,th{border-bottom:1px solid #E5E8EF;padding:8px;text-align:left;font-size:14px;vertical-align:top}
+video,audio{width:100%;max-width:560px;border-radius:14px;background:#000}
+img.sig{max-width:320px;background:#fff;border:1px solid #C9CFDB;border-radius:12px}
+details summary{cursor:pointer;font-weight:700;margin:6px 0}
+.counter{font-size:13px;color:#5B6170;text-align:right}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px}
+.admin-card h2{display:flex;justify-content:space-between;align-items:center}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;font-size:14px;margin:6px 0}.kv dt{color:#5B6170}.kv dd{margin:0}
+.seg{display:inline-flex;background:#fff;border:1px solid #C9CFDB;border-radius:14px;padding:3px;gap:3px}
+.seg button{background:transparent;color:#181A1F;padding:8px 16px;border-radius:11px}.seg button.active{background:#2563EB;color:#fff}
+.badge.ok{background:#E8F5EC;color:#146C2E;border-color:#A9D8B8}
+input.auto{width:auto}.gap16{height:16px}

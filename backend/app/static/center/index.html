@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>끄덕 센터 · 행정처리원</title>
+<link rel="stylesheet" href="/center/static/style.css">
+<script src="/center/static/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">끄덕 <span class="sub">센터 행정처리 (가상 시연)</span></div>
+  <div id="who" class="who"></div>
+</header>
+<main id="root">
+  <section id="login" class="card narrow hidden">
+    <h1>센터 담당자 로그인</h1>
+    <p class="hint">요양보호사 계정으로는 로그인할 수 없습니다. 시연 계정은 backend/data/demo-credentials.txt 에 있습니다.</p>
+    <form id="loginForm">
+      <label>아이디 <input id="lu" autocomplete="username" required></label>
+      <label>비밀번호 <input id="lp" type="password" autocomplete="current-password" required></label>
+      <button class="primary" type="submit">로그인</button>
+      <p id="loginErr" class="err"></p>
+    </form>
+  </section>
+  <section id="app" class="hidden">
+    <nav class="tabs">
+      <button data-tab="cases" class="tab active">상담·신청</button>
+      <button data-tab="clients" class="tab">어르신·원장·회신</button>
+      <button data-tab="import" class="tab">원장 가져오기</button>
+      <button data-tab="admin" class="tab hidden" id="adminTab">시스템 설정</button>
+    </nav>
+    <div id="tab-cases">
+      <div class="filters" id="filters"></div>
+      <div class="split">
+        <div id="caseList" class="list"></div>
+        <div id="caseDetail" class="detail card"><p class="hint">왼쪽에서 상담을 고르세요.</p></div>
+      </div>
+    </div>
+    <div id="tab-clients" class="hidden">
+      <div class="split">
+        <div id="clientList" class="list"></div>
+        <div id="clientDetail" class="detail card"><p class="hint">어르신을 고르세요.</p></div>
+      </div>
+    </div>
+    <div id="tab-import" class="hidden card">
+      <h2>원장 가져오기 (Excel .xlsx · CSV UTF-8/CP949)</h2>
+      <p class="hint">원본 파일은 서버에 보관하지 않습니다. 대상자 번호로만 연결하며, 행마다 담당자가 대상자와 사업을 직접 확인해야 들어갑니다. 자동 실수급 조회·지속 동기화가 아닙니다.</p>
+      <div class="row">
+        <input type="file" id="impFile" accept=".xlsx,.csv">
+        <label>제목 행 <input id="impHeader" type="number" min="1" value="1" class="small"></label>
+        <label>인코딩 <select id="impEnc"><option value="auto">자동</option><option value="utf-8-sig">UTF-8</option><option value="cp949">CP949</option></select></label>
+        <button id="impPreview" class="secondary">미리보기</button>
+      </div>
+      <div id="impResult"></div>
+    </div>
+    <div id="tab-admin" class="hidden">
+      <p class="hint">관리자 전용입니다. 저장한 API 키는 서버에서 Windows DPAPI(현재 사용자 범위)로 암호화하며, 화면에는 등록 여부와 가린 값만 보입니다. 설정을 바꿔도 방문 기록·로그인·접수 자료는 그대로입니다.</p>
+      <div id="adminRoot"></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

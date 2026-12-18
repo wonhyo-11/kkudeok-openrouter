@@ -1,0 +1,1446 @@
+{
+ "login": [
+  {
+   "token": "P2TqFPpmpKCpX4yfAtW9ebbwcs8XotjQL7WNknxiu6Y",
+   "role": "caregiver",
+   "display_name": "한미래 요양보호사",
+   "center_id": "ct-1",
+   "expires_at": "2026-12-18T20:30:00+09:00"
+  }
+ ],
+ "meta": [
+  {
+   "demo_mode": true,
+   "now_kst": "2026-12-18T08:30:00+09:00",
+   "today_kst": "2026-12-18",
+   "server_mode": "local_demo",
+   "ai": {
+    "memo_model": "anthropic/claude-haiku-5.5",
+    "recommend_model": "anthropic/claude-sonnet-5.5",
+    "key_configured": true,
+    "enabled": true
+   },
+   "public_data": {
+    "key_configured": true
+   }
+  }
+ ],
+ "today": [
+  {
+   "today_kst": "2026-12-18",
+   "now_kst": "2026-12-18T08:30:00+09:00",
+   "demo_mode": true,
+   "visits": [
+    {
+     "visit_id": "v-20261218-kim-a",
+     "status": "scheduled",
+     "sched_start": "09:00",
+     "sched_end": "11:00",
+     "client": {
+      "id": "cl-kim",
+      "client_no": "D-1001",
+      "name": "김순자",
+      "age": 82,
+      "grade": "3등급",
+      "sido": "서울특별시",
+      "sigungu": "중구"
+     },
+     "support_count": 0,
+     "has_center_reply": true,
+     "required_count": 1
+    },
+    {
+     "visit_id": "v-20261218-lee-a",
+     "status": "scheduled",
+     "sched_start": "11:30",
+     "sched_end": "12:30",
+     "client": {
+      "id": "cl-lee",
+      "client_no": "D-1002",
+      "name": "이영희",
+      "age": 79,
+      "grade": "4등급",
+      "sido": "서울특별시",
+      "sigungu": "서대문구"
+     },
+     "support_count": 0,
+     "has_center_reply": false,
+     "required_count": 0
+    },
+    {
+     "visit_id": "v-20261218-park-a",
+     "status": "scheduled",
+     "sched_start": "13:00",
+     "sched_end": "14:00",
+     "client": {
+      "id": "cl-park",
+      "client_no": "D-1003",
+      "name": "박정숙",
+      "age": 85,
+      "grade": "2등급",
+      "sido": "서울특별시",
+      "sigungu": "마포구"
+     },
+     "support_count": 0,
+     "has_center_reply": false,
+     "required_count": 0
+    },
+    {
+     "visit_id": "v-20261218-choi-a",
+     "status": "scheduled",
+     "sched_start": "14:30",
+     "sched_end": "15:30",
+     "client": {
+      "id": "cl-choi",
+      "client_no": "D-1004",
+      "name": "최복남",
+      "age": 88,
+      "grade": "3등급",
+      "sido": "서울특별시",
+      "sigungu": "중구"
+     },
+     "support_count": 1,
+     "has_center_reply": false,
+     "required_count": 0
+    },
+    {
+     "visit_id": "v-20261218-kim-b",
+     "status": "scheduled",
+     "sched_start": "16:00",
+     "sched_end": "17:00",
+     "client": {
+      "id": "cl-kim",
+      "client_no": "D-1001",
+      "name": "김순자",
+      "age": 82,
+      "grade": "3등급",
+      "sido": "서울특별시",
+      "sigungu": "중구"
+     },
+     "support_count": 0,
+     "has_center_reply": true,
+     "required_count": 1
+    }
+   ]
+  }
+ ],
+ "visit": [
+  {
+   "visit_id": "v-20261218-lee-a",
+   "status": "in_progress",
+   "date": "2026-12-18",
+   "sched_start": "11:30",
+   "sched_end": "12:30",
+   "client": {
+    "id": "cl-lee",
+    "client_no": "D-1002",
+    "name": "이영희",
+    "age": 79,
+    "grade": "4등급",
+    "sido": "서울특별시",
+    "sigungu": "서대문구",
+    "cert_expiry": "2027-10-24"
+   },
+   "started_at": "2026-12-18T08:30:00+09:00",
+   "ended_at": null,
+   "start_method": "demo",
+   "handover": {
+    "previous_notes": [],
+    "unresolved": [],
+    "deferred": [],
+    "center_replies": [],
+    "required_questions": []
+   },
+   "required_questions": [],
+   "answers": [],
+   "memo": null,
+   "care_record_submitted": false
+  },
+  {
+   "visit_id": "v-20261218-kim-a",
+   "status": "in_progress",
+   "date": "2026-12-18",
+   "sched_start": "09:00",
+   "sched_end": "11:00",
+   "client": {
+    "id": "cl-kim",
+    "client_no": "D-1001",
+    "name": "김순자",
+    "age": 82,
+    "grade": "3등급",
+    "sido": "서울특별시",
+    "sigungu": "중구",
+    "cert_expiry": "2027-07-06"
+   },
+   "started_at": "2026-12-18T08:30:00+09:00",
+   "ended_at": null,
+   "start_method": "demo",
+   "handover": {
+    "previous_notes": [],
+    "unresolved": [],
+    "deferred": [],
+    "center_replies": [
+     {
+      "reply_id": "rp-d29842d3a961",
+      "version": 1,
+      "text": "지난번 말씀하신 안전손잡이는 구청 담당과 확인 중입니다. 오늘 설치됐는지 한 번 봐 주세요.",
+      "updated_at": "2026-12-18T08:00:00+09:00"
+     }
+    ],
+    "required_questions": [
+     {
+      "rq_id": "rq-e38ef8aa1a67",
+      "rq_version": 1,
+      "qtype": "handrail",
+      "text": "안전손잡이가 설치됐나요?",
+      "options": [
+       "설치 완료",
+       "미설치",
+       "사용 불편",
+       "확인 못함"
+      ]
+     }
+    ]
+   },
+   "required_questions": [
+    {
+     "rq_id": "rq-e38ef8aa1a67",
+     "rq_version": 1,
+     "qtype": "handrail",
+     "text": "안전손잡이가 설치됐나요?",
+     "options": [
+      "설치 완료",
+      "미설치",
+      "사용 불편",
+      "확인 못함"
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "rq_id": "rq-e38ef8aa1a67",
+     "rq_version": 1,
+     "answer": "확인 못함",
+     "share_consent": true,
+     "stale": false
+    }
+   ],
+   "memo": null,
+   "care_record_submitted": false
+  }
+ ],
+ "memo": [
+  {
+   "memo_version": 1,
+   "saved": true,
+   "analysis": {
+    "status": "done",
+    "message": "AI 정리 완료(서버 재검증 통과 항목만 표시)."
+   },
+   "recommend": {
+    "job_id": "rj-776420cdd2a3402f",
+    "status": "running"
+   }
+  }
+ ],
+ "analysis": [
+  {
+   "memo_version": 1,
+   "override_version": 0,
+   "status": "done",
+   "source": "ai",
+   "message": "AI 정리 완료(서버 재검증 통과 항목만 표시).",
+   "summary": "오늘 확인: 식사(새로 확인)",
+   "topics": [
+    {
+     "evidence": "도시락은 월·수·금에 오는데 토요일과 일요일에는 점심을 거르세요",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "new",
+     "subject": "self",
+     "topic": "meal",
+     "label": "식사",
+     "status_label": "새로 확인"
+    }
+   ],
+   "followup_questions": [
+    "식사를 거르시는 요일이나 끼니가 정해져 있나요?"
+   ],
+   "next_visit_notes": [
+    "식사량과 거르는 끼니를 다시 확인하세요."
+   ],
+   "special_note_draft": "도시락은 월·수·금에 오는데 토요일과 일요일에는 점심을 거르세요",
+   "external_scope_notice": "외부 AI(OpenRouter)에는 이름·연락처·주소·병원명 등을 지운 메모 문장, 연령대·지역·등급 같은 최소 정보만 보냅니다. 녹음·영상·서명·신청서, 공유를 허락하지 않은 답변은 보내지 않습니다."
+  },
+  {
+   "memo_version": 1,
+   "override_version": 0,
+   "status": "local_rules",
+   "source": "local_rules",
+   "message": "AI 키가 없거나 꺼져 있어 로컬 규칙으로 정리했습니다.",
+   "summary": "오늘 확인: 낙상 위험(새로 확인), 정서(새로 확인), 식사(새로 확인)",
+   "topics": [
+    {
+     "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "new",
+     "subject": "self",
+     "topic": "fall",
+     "label": "낙상 위험",
+     "status_label": "새로 확인"
+    },
+    {
+     "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "new",
+     "subject": "self",
+     "topic": "mood",
+     "label": "정서",
+     "status_label": "새로 확인"
+    },
+    {
+     "evidence": "최근 3일간 식사를 절반만 드심",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "new",
+     "subject": "self",
+     "topic": "meal",
+     "label": "식사",
+     "status_label": "새로 확인"
+    }
+   ],
+   "followup_questions": [
+    "넘어질 뻔한 곳이 화장실 말고도 있나요?",
+    "식사를 거르시는 요일이나 끼니가 정해져 있나요?"
+   ],
+   "next_visit_notes": [
+    "화장실 등 이동할 때 낙상에 주의하세요.",
+    "식사량과 거르는 끼니를 다시 확인하세요.",
+    "기분과 불안감을 살펴 주세요."
+   ],
+   "special_note_draft": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심 / 최근 3일간 식사를 절반만 드심",
+   "external_scope_notice": "외부 AI(OpenRouter)에는 이름·연락처·주소·병원명 등을 지운 메모 문장, 연령대·지역·등급 같은 최소 정보만 보냅니다. 녹음·영상·서명·신청서, 공유를 허락하지 않은 답변은 보내지 않습니다."
+  }
+ ],
+ "welfare": [
+  {
+   "reason_line": "오늘·지난 기록(식사)을(를) 바탕으로 확인할 지원을 모았어요.",
+   "memo_version": 1,
+   "today_needs": [
+    {
+     "need_key": "need:meal",
+     "topic": "meal",
+     "help_item": "도시락 지원",
+     "label": "식사",
+     "reason": "오늘 기록에서 확인",
+     "evidence": "도시락은 월·수·금에 오는데 토요일과 일요일에는 점심을 거르세요",
+     "ledger": {
+      "status": "providing",
+      "label": "제공 중",
+      "name": "서대문 어르신 도시락(이용 중)",
+      "days": [
+       "mon",
+       "wed",
+       "fri"
+      ]
+     },
+     "field_answer": null,
+     "field_options": [
+      "이용하지 않음",
+      "일부만 이용 중",
+      "이미 이용 중",
+      "확인 못함"
+     ],
+     "blocked": {
+      "code": "duplicate_active",
+      "message": "센터 원장에 '서대문 어르신 도시락(이용 중)'이(가) '제공 중' 상태입니다. 상태를 정정하기 전까지 다시 신청할 수 없습니다."
+     },
+     "deferred": false,
+     "carried_from_deferral": false,
+     "linked_programs": [
+      {
+       "source": "local",
+       "code": "L-WKND",
+       "name": "주말 어르신 대체식 지원",
+       "category": "candidates"
+      }
+     ],
+     "renew": null
+    }
+   ],
+   "status_checks": [],
+   "ai": {
+    "status": "success",
+    "message": "",
+    "job_id": "rj-776420cdd2a3402f",
+    "candidates": [
+     {
+      "apply_method": "동주민센터 방문 신청",
+      "benefit": "주 7회 점심 대체식 도시락 배달",
+      "code": "L-WKND",
+      "conditions": [
+       {
+        "basis": "age:65이상=met, district=met, lives_alone=met",
+        "kind": "required",
+        "text": "서대문구에 거주하는 만 65세 이상 홀로 사는 어르신",
+        "verdict": "met"
+       }
+      ],
+      "dept": "",
+      "detail_fetched_at": "2026-12-18T08:30:00+09:00",
+      "difference": "겹치는 날: 월·수·금 · 보완 가능한 날: 토·일",
+      "evidence": "토요일과 일요일에는 점심을 거르세요",
+      "fetched_at": "2026-12-18T08:30:00+09:00",
+      "link": "https://www.bokjiro.go.kr/",
+      "meal_days": {
+       "candidate": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+       ],
+       "confirmed": false,
+       "existing": [
+        "mon",
+        "wed",
+        "fri"
+       ],
+       "existing_unconfirmed": false,
+       "fillable": [
+        "sat",
+        "sun"
+       ],
+       "meal_types": [
+        "lunchbox",
+        "substitute",
+        "delivery"
+       ],
+       "needed": [
+        "sat",
+        "sun"
+       ],
+       "note": "담당자가 실제 제공을 확인하기 전에는 요일을 확정하지 않습니다.",
+       "overlap": [
+        "mon",
+        "wed",
+        "fri"
+       ]
+      },
+      "missing_facts": [],
+      "name": "주말 어르신 대체식 지원",
+      "questions": [],
+      "reason": "주말 점심 공백을 보완할 수 있는 사업",
+      "record": 0,
+      "source": "local",
+      "summary": "주말(토·일) 점심을 거르는 어르신께 대체식 배달",
+      "target": "서대문구에 거주하는 만 65세 이상 홀로 사는 어르신",
+      "visit_date": "2026-12-18",
+      "target_key": "program:local:L-WKND:주말 어르신 대체식 지원",
+      "field_answer": null
+     }
+    ],
+    "extra_check": [],
+    "mismatch": [],
+    "statement_check": [],
+    "detail_unverified": [],
+    "requested_lookup": [],
+    "seoul_meal_notice": null,
+    "data_basis": {
+     "central": {
+      "fetched_at": "2026-12-18T08:30:00+09:00",
+      "mode": "live",
+      "status": "ok",
+      "total": 2
+     },
+     "local": {
+      "fetched_at": "2026-12-18T08:30:00+09:00",
+      "mode": "live",
+      "sido": "서울특별시",
+      "status": "ok",
+      "total": 8
+     }
+    },
+    "counts": {
+     "candidates": 1,
+     "detail_unverified": 0,
+     "extra_check": 0,
+     "mismatch": 0,
+     "model_selected": 1,
+     "population": 10,
+     "reviewed": 4,
+     "sent": 4,
+     "statement_check": 0
+    },
+    "status_label": "AI 사업 비교 완료",
+    "completed_at": "2026-12-18T08:30:00+09:00"
+   },
+   "checklist": {
+    "first": [],
+    "also": [],
+    "done": []
+   },
+   "help_items": [
+    "도시락 지원",
+    "장기요양 인정 갱신",
+    "안전 손잡이 지원",
+    "이동 보조기구 지원",
+    "난방비 지원",
+    "생활비 지원",
+    "의료비 지원",
+    "말벗 서비스",
+    "돌봄 서비스"
+   ]
+  },
+  {
+   "reason_line": "오늘·지난 기록(낙상 위험·정서·식사)을(를) 바탕으로 확인할 지원을 모았어요.",
+   "memo_version": 1,
+   "today_needs": [
+    {
+     "need_key": "need:fall",
+     "topic": "fall",
+     "help_item": "안전 손잡이 지원",
+     "label": "낙상 위험",
+     "reason": "오늘 기록에서 확인",
+     "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+     "ledger": null,
+     "field_answer": null,
+     "field_options": [
+      "이용하지 않음",
+      "일부만 이용 중",
+      "이미 이용 중",
+      "확인 못함"
+     ],
+     "blocked": null,
+     "deferred": false,
+     "carried_from_deferral": false,
+     "linked_programs": [],
+     "renew": null
+    },
+    {
+     "need_key": "need:mood",
+     "topic": "mood",
+     "help_item": "말벗 서비스",
+     "label": "정서",
+     "reason": "오늘 기록에서 확인",
+     "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+     "ledger": null,
+     "field_answer": null,
+     "field_options": [
+      "이용하지 않음",
+      "일부만 이용 중",
+      "이미 이용 중",
+      "확인 못함"
+     ],
+     "blocked": null,
+     "deferred": false,
+     "carried_from_deferral": false,
+     "linked_programs": [],
+     "renew": null
+    },
+    {
+     "need_key": "need:meal",
+     "topic": "meal",
+     "help_item": "도시락 지원",
+     "label": "식사",
+     "reason": "오늘 기록에서 확인",
+     "evidence": "최근 3일간 식사를 절반만 드심",
+     "ledger": null,
+     "field_answer": null,
+     "field_options": [
+      "이용하지 않음",
+      "일부만 이용 중",
+      "이미 이용 중",
+      "확인 못함"
+     ],
+     "blocked": null,
+     "deferred": false,
+     "carried_from_deferral": false,
+     "linked_programs": [],
+     "renew": null
+    }
+   ],
+   "status_checks": [],
+   "ai": {
+    "status": "public_data_error",
+    "message": "PUBLIC_DATA_API_KEY가 없어 공공사업 자료를 조회하지 못했습니다. 사업을 지어내지 않습니다.",
+    "job_id": "rj-853416df8f2b48fa",
+    "candidates": [],
+    "extra_check": [],
+    "mismatch": [],
+    "statement_check": [],
+    "detail_unverified": [],
+    "requested_lookup": [],
+    "seoul_meal_notice": null,
+    "data_basis": null,
+    "counts": {},
+    "status_label": "공공자료 조회 실패",
+    "completed_at": "2026-12-18T08:30:00+09:00"
+   },
+   "checklist": {
+    "first": [
+     {
+      "no": 2,
+      "title": "본인 신청과 가족 연락 방법 확인",
+      "change": "가족이 해외에 거주",
+      "evidence": [
+       {
+        "visit_date": "2026-11-29",
+        "quote": "아드님이 이번 달 말에 해외 출장을 간다고 하셨다고 함",
+        "record": 3
+       }
+      ],
+      "evidence_key": "ba9c90fec639ddf7",
+      "reason": "가족이 해외 거주 등으로 연락하기 어려우면 본인이 직접 신청하기 원하는지, 연락 가능한 사람과 기관이 요구하는 서류를 확인합니다.",
+      "question": "가족과 연락이 어려우면 본인이 직접 신청하길 원하시나요? 연락 가능한 분이 계신가요?",
+      "method": "가족이 해외 거주 등으로 연락하기 어려우면 본인이 직접 신청하기 원하는지, 연락 가능한 사람과 기관이 요구하는 서류를 확인합니다.",
+      "agency": "센터",
+      "official_source": null,
+      "official_source_note": "확인 필요",
+      "state": "open"
+     }
+    ],
+    "also": [],
+    "done": []
+   },
+   "help_items": [
+    "도시락 지원",
+    "장기요양 인정 갱신",
+    "안전 손잡이 지원",
+    "이동 보조기구 지원",
+    "난방비 지원",
+    "생활비 지원",
+    "의료비 지원",
+    "말벗 서비스",
+    "돌봄 서비스"
+   ]
+  }
+ ],
+ "progsearch": [
+  {
+   "items": [
+    {
+     "source": "local",
+     "code": "L-USED",
+     "name": "서대문 어르신 도시락(이용 중)",
+     "summary": "평일 도시락 배달",
+     "link": "https://www.bokjiro.go.kr/",
+     "region": "서울특별시 서대문구"
+    }
+   ],
+   "status": "ok",
+   "total": 1,
+   "data_basis": {
+    "central": {
+     "fetched_at": "2026-12-18T08:30:00+09:00",
+     "mode": "stored",
+     "status": "ok"
+    },
+    "local": {
+     "fetched_at": "2026-12-18T08:30:00+09:00",
+     "mode": "stored",
+     "status": "ok"
+    }
+   },
+   "note": "직접 검색 결과는 AI 추천이 아닙니다."
+  }
+ ],
+ "clsearch": [
+  {
+   "items": [
+    {
+     "no": 11,
+     "title": "국민연금 유족연금 청구",
+     "reason": "배우자와 사별했다면 고인의 국민연금 가입·납부·수급 이력과 생계유지 요건을 국민연금공단에 문의할 수 있게 합니다.",
+     "question": "돌아가신 배우자분이 국민연금에 가입하셨었나요?",
+     "agency": "국민연금공단",
+     "official_source": null,
+     "official_source_note": "확인 필요",
+     "evidence": [],
+     "state": "open"
+    },
+    {
+     "no": 12,
+     "title": "기초연금 가구 유형 변경",
+     "reason": "사별·혼인·이혼 등 가구 변화가 있으면 현재 기초연금 수급 이력과 가구 유형 반영 여부, 추가 신고 필요를 확인합니다.",
+     "question": "기초연금 가구 유형 변경을 신고하셨나요?",
+     "agency": "주민센터·국민연금공단",
+     "official_source": null,
+     "official_source_note": "확인 필요",
+     "evidence": [],
+     "state": "open"
+    },
+    {
+     "no": 13,
+     "title": "안심상속 재산조회",
+     "reason": "사별 후 본인이 상속 관련 조회를 원하면 정부24 또는 주민센터에 신청 주체와 기한을 확인합니다.",
+     "question": "상속 관련 재산 조회를 원하시나요?",
+     "agency": "정부24·주민센터",
+     "official_source": null,
+     "official_source_note": "확인 필요",
+     "evidence": [],
+     "state": "open"
+    }
+   ],
+   "note": "근거 없이 직접 찾아본 항목입니다(자동 추천 아님)."
+  }
+ ],
+ "inquiry": [
+  {
+   "case_id": "case-e0f3029d3bcb4c45",
+   "status": "pending",
+   "receipt_label": "센터 접수 완료 · 기관 미제출",
+   "duplicate": false
+  }
+ ],
+ "cases": [
+  {
+   "items": [
+    {
+     "case_id": "case-e0f3029d3bcb4c45",
+     "ctype": "inquiry",
+     "status": "pending",
+     "evidence_state": "none",
+     "items": [
+      {
+       "code": "L-WKND",
+       "kind": "program",
+       "name": "x",
+       "source": "local"
+      }
+     ],
+     "created_at": "2026-12-18T08:30:00+09:00"
+    }
+   ]
+  }
+ ],
+ "bykey": [
+  {
+   "case_id": "case-e0f3029d3bcb4c45",
+   "status": "pending",
+   "evidence_state": "none",
+   "ctype": "inquiry",
+   "content_hash": "913dacf9e95cd241338a0b75019b7e392ddd3df66b59413763a35618b0afd832",
+   "receipt_label": "센터 접수 완료 · 기관 미제출"
+  }
+ ],
+ "tagreg": [
+  {
+   "uid": "AABBCCDD",
+   "client_id": "cl-lee",
+   "label": "테스트용 실물 태그(공단 인증 아님)"
+  }
+ ],
+ "start": [
+  {
+   "visit": {
+    "visit_id": "v-20261218-kim-a",
+    "status": "in_progress",
+    "date": "2026-12-18",
+    "sched_start": "09:00",
+    "sched_end": "11:00",
+    "client": {
+     "id": "cl-kim",
+     "client_no": "D-1001",
+     "name": "김순자",
+     "age": 82,
+     "grade": "3등급",
+     "sido": "서울특별시",
+     "sigungu": "중구",
+     "cert_expiry": "2027-07-06"
+    },
+    "started_at": "2026-12-18T08:30:00+09:00",
+    "ended_at": null,
+    "start_method": "demo",
+    "handover": {
+     "previous_notes": [],
+     "unresolved": [],
+     "deferred": [],
+     "center_replies": [
+      {
+       "reply_id": "rp-d29842d3a961",
+       "version": 1,
+       "text": "지난번 말씀하신 안전손잡이는 구청 담당과 확인 중입니다. 오늘 설치됐는지 한 번 봐 주세요.",
+       "updated_at": "2026-12-18T08:00:00+09:00"
+      }
+     ],
+     "required_questions": [
+      {
+       "rq_id": "rq-e38ef8aa1a67",
+       "rq_version": 1,
+       "qtype": "handrail",
+       "text": "안전손잡이가 설치됐나요?",
+       "options": [
+        "설치 완료",
+        "미설치",
+        "사용 불편",
+        "확인 못함"
+       ]
+      }
+     ]
+    },
+    "required_questions": [
+     {
+      "rq_id": "rq-e38ef8aa1a67",
+      "rq_version": 1,
+      "qtype": "handrail",
+      "text": "안전손잡이가 설치됐나요?",
+      "options": [
+       "설치 완료",
+       "미설치",
+       "사용 불편",
+       "확인 못함"
+      ]
+     }
+    ],
+    "answers": [],
+    "memo": null,
+    "care_record_submitted": false
+   },
+   "handover": {
+    "previous_notes": [],
+    "unresolved": [],
+    "deferred": [],
+    "center_replies": [
+     {
+      "reply_id": "rp-d29842d3a961",
+      "version": 1,
+      "text": "지난번 말씀하신 안전손잡이는 구청 담당과 확인 중입니다. 오늘 설치됐는지 한 번 봐 주세요.",
+      "updated_at": "2026-12-18T08:00:00+09:00"
+     }
+    ],
+    "required_questions": [
+     {
+      "rq_id": "rq-e38ef8aa1a67",
+      "rq_version": 1,
+      "qtype": "handrail",
+      "text": "안전손잡이가 설치됐나요?",
+      "options": [
+       "설치 완료",
+       "미설치",
+       "사용 불편",
+       "확인 못함"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "answer": [
+  {
+   "ok": true,
+   "stale": false
+  }
+ ],
+ "topics": [
+  {
+   "memo_version": 1,
+   "override_version": 1,
+   "status": "local_rules",
+   "source": "user",
+   "message": "AI 키가 없거나 꺼져 있어 로컬 규칙으로 정리했습니다.",
+   "summary": "오늘 확인: 낙상 위험(해결), 정서(새로 확인), 식사(새로 확인)",
+   "topics": [
+    {
+     "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "resolved",
+     "subject": "self",
+     "topic": "fall",
+     "user_set": true,
+     "label": "낙상 위험",
+     "status_label": "해결"
+    },
+    {
+     "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "new",
+     "subject": "self",
+     "topic": "mood",
+     "label": "정서",
+     "status_label": "새로 확인"
+    },
+    {
+     "evidence": "최근 3일간 식사를 절반만 드심",
+     "factuality": "actual",
+     "record": 0,
+     "source": "local_rules",
+     "status": "new",
+     "subject": "self",
+     "topic": "meal",
+     "label": "식사",
+     "status_label": "새로 확인"
+    }
+   ],
+   "followup_questions": [
+    "식사를 거르시는 요일이나 끼니가 정해져 있나요?",
+    "불안하거나 외롭다고 느끼시는 때가 언제인가요?"
+   ],
+   "next_visit_notes": [
+    "식사량과 거르는 끼니를 다시 확인하세요.",
+    "기분과 불안감을 살펴 주세요."
+   ],
+   "special_note_draft": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심 / 최근 3일간 식사를 절반만 드심",
+   "external_scope_notice": "외부 AI(OpenRouter)에는 이름·연락처·주소·병원명 등을 지운 메모 문장, 연령대·지역·등급 같은 최소 정보만 보냅니다. 녹음·영상·서명·신청서, 공유를 허락하지 않은 답변은 보내지 않습니다."
+  }
+ ],
+ "field": [
+  {
+   "error": "invalid",
+   "message": "보기에 없는 답입니다."
+  }
+ ],
+ "deferral": [
+  {
+   "ok": true
+  }
+ ],
+ "end": [
+  {
+   "visit": {
+    "visit_id": "v-20261218-kim-a",
+    "status": "ended",
+    "date": "2026-12-18",
+    "sched_start": "09:00",
+    "sched_end": "11:00",
+    "client": {
+     "id": "cl-kim",
+     "client_no": "D-1001",
+     "name": "김순자",
+     "age": 82,
+     "grade": "3등급",
+     "sido": "서울특별시",
+     "sigungu": "중구",
+     "cert_expiry": "2027-07-06"
+    },
+    "started_at": "2026-12-18T08:30:00+09:00",
+    "ended_at": "2026-12-18T10:30:00+09:00",
+    "start_method": "demo",
+    "handover": {
+     "previous_notes": [],
+     "unresolved": [
+      {
+       "topic": "meal",
+       "label": "식사",
+       "status": "new",
+       "evidence": "최근 3일간 식사를 절반만 드심",
+       "since": "2026-12-18"
+      },
+      {
+       "topic": "mood",
+       "label": "정서",
+       "status": "new",
+       "evidence": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심",
+       "since": "2026-12-18"
+      }
+     ],
+     "deferred": [],
+     "center_replies": [
+      {
+       "reply_id": "rp-d29842d3a961",
+       "version": 1,
+       "text": "지난번 말씀하신 안전손잡이는 구청 담당과 확인 중입니다. 오늘 설치됐는지 한 번 봐 주세요.",
+       "updated_at": "2026-12-18T08:00:00+09:00"
+      }
+     ],
+     "required_questions": [
+      {
+       "rq_id": "rq-e38ef8aa1a67",
+       "rq_version": 1,
+       "qtype": "handrail",
+       "text": "안전손잡이가 설치됐나요?",
+       "options": [
+        "설치 완료",
+        "미설치",
+        "사용 불편",
+        "확인 못함"
+       ]
+      }
+     ]
+    },
+    "required_questions": [
+     {
+      "rq_id": "rq-e38ef8aa1a67",
+      "rq_version": 1,
+      "qtype": "handrail",
+      "text": "안전손잡이가 설치됐나요?",
+      "options": [
+       "설치 완료",
+       "미설치",
+       "사용 불편",
+       "확인 못함"
+      ]
+     }
+    ],
+    "answers": [
+     {
+      "rq_id": "rq-e38ef8aa1a67",
+      "rq_version": 1,
+      "answer": "확인 못함",
+      "share_consent": true,
+      "stale": false
+     }
+    ],
+    "memo": {
+     "version": 1,
+     "text": "어제 화장실에서 넘어질 뻔했고 손잡이가 없어서 불안하다고 하심. 최근 3일간 식사를 절반만 드심."
+    },
+    "care_record_submitted": false
+   }
+  }
+ ],
+ "end_err": [
+  {
+   "error": "already_ended",
+   "message": "이미 종료한 방문입니다."
+  }
+ ],
+ "application": [
+  {
+   "case_id": "case-8fc93ee4f0124cfa",
+   "status": "receiving",
+   "received": [],
+   "missing": [
+    "explanation_audio",
+    "consent_video",
+    "signature",
+    "form"
+   ],
+   "duplicate": false
+  }
+ ],
+ "part": [
+  {
+   "received": [
+    "consent_video"
+   ],
+   "missing": [
+    "explanation_audio",
+    "signature",
+    "form"
+   ],
+   "status": "receiving",
+   "receipt_label": null
+  }
+ ],
+ "caseaction": [
+  {
+   "status": "cancelled",
+   "evidence_state": "deleted",
+   "note": "외부 기관 처리와 무관합니다."
+  }
+ ],
+ "guide_renew": {
+  "kind": "renew",
+  "title": "장기요양 인정 갱신",
+  "code": null,
+  "source": "nhis",
+  "eligibility": "장기요양 인정 유효기간이 끝나기 전에 계속 급여를 받으려는 수급자 본인(대리 신청 가능).",
+  "period": "유효기간 만료 90일 전부터 30일 전까지 갱신 신청 — 만료일 2027-02-14(D-58)",
+  "period_state": "지금 신청할 수 있어요. 신청 마감 권장일은 2027-01-15예요(만료 30일 전).",
+  "deadline": "2027-01-15",
+  "d_day": 58,
+  "agency": "국민건강보험공단 관할 지사(노인장기요양보험 운영센터)",
+  "method": "공단 지사 방문, 우편·팩스, 또는 노인장기요양보험 누리집(인터넷) 신청. 신청 후 공단 직원의 방문 조사가 있어요.",
+  "contact": "국민건강보험공단 고객센터 ☎1577-1000",
+  "sources": [
+   {
+    "name": "국민건강보험공단 노인장기요양보험",
+    "url": "https://www.longtermcare.or.kr"
+   },
+   {
+    "name": "노인장기요양보험법 시행령 제8조(장기요양인정의 갱신)",
+    "url": "https://www.law.go.kr"
+   }
+  ],
+  "info_date": "2026-12-19",
+  "verified": true,
+  "info_note": "앱에 내장된 안내 기준일입니다. 서식·제출 서류는 바뀔 수 있으니 신청 전에 공단에 한 번 확인하세요.",
+  "documents": [
+   {
+    "id": "renew_form",
+    "name": "장기요양인정 갱신 신청서",
+    "who": "self",
+    "requirement": "required",
+    "original": "원본(공단 서식)",
+    "issuer": "국민건강보험공단 지사·누리집 서식",
+    "basis": "공단 갱신 신청 안내",
+    "state": "need",
+    "state_label": "준비 필요",
+    "requirement_label": "필수(공식 안내)",
+    "who_label": "본인",
+    "updated_at": null
+   },
+   {
+    "id": "id_card",
+    "name": "신청인 신분증",
+    "who": "self",
+    "requirement": "required",
+    "original": "원본 지참(본인 확인용 · 앱에서 촬영·수집하지 않음)",
+    "issuer": "본인 소지",
+    "basis": "공단 방문 신청 시 본인 확인",
+    "state": "need",
+    "state_label": "준비 필요",
+    "requirement_label": "필수(공식 안내)",
+    "who_label": "본인",
+    "updated_at": null
+   },
+   {
+    "id": "doctor_opinion",
+    "name": "의사소견서",
+    "who": "self",
+    "requirement": "check",
+    "original": "원본",
+    "issuer": "의료기관(공단이 발급 의뢰서를 보내는 경우가 있음)",
+    "basis": "제출 대상·시기가 개인별로 달라 공단 안내를 따라야 함",
+    "state": "check",
+    "state_label": "기관 확인 필요",
+    "requirement_label": "기관 확인 필요",
+    "who_label": "본인",
+    "updated_at": null
+   },
+   {
+    "id": "proxy_id",
+    "name": "대리인 신분증",
+    "who": "proxy",
+    "requirement": "conditional",
+    "original": "원본 지참",
+    "issuer": "대리인 소지",
+    "basis": "가족 등 대리인이 신청하는 경우",
+    "state": "need",
+    "state_label": "준비 필요",
+    "requirement_label": "상황에 따라",
+    "who_label": "대리 신청 시",
+    "updated_at": null
+   },
+   {
+    "id": "proxy_relation",
+    "name": "대리인 관계 확인 서류(가족관계증명서 등) 또는 위임장",
+    "who": "proxy",
+    "requirement": "check",
+    "original": "확인 필요",
+    "issuer": "주민센터·정부24(가족관계증명서)",
+    "basis": "대리인 유형에 따라 필요한 서류가 달라 공단 확인 필요",
+    "state": "check",
+    "state_label": "기관 확인 필요",
+    "requirement_label": "기관 확인 필요",
+    "who_label": "대리 신청 시",
+    "updated_at": null
+   }
+  ],
+  "before_visit": [
+   "현재 인정 유효기간 만료일을 장기요양인정서로 확인",
+   "방문 조사 때 함께 있을 보호자 일정 확인",
+   "최근 병원 진료·복용 약 목록을 미리 정리(조사 때 질문받을 수 있음)"
+  ],
+  "unknowns": [],
+  "how_to_check": [
+   "담당 기관(읍·면·동 주민센터 또는 사업 담당 부서)에 전화해 사업명과 함께 '필요 서류'를 물어보세요.",
+   "보건복지상담센터 ☎129 (평일 09~18시)에서 복지 서비스 신청 방법을 안내받을 수 있어요.",
+   "복지로(www.bokjiro.go.kr)에서 사업명을 검색해 '신청 방법'과 '구비 서류'를 확인하세요."
+  ],
+  "target_key": "renew",
+  "progress": {
+   "need": 3,
+   "ready": 0,
+   "na": 0,
+   "check": 2,
+   "total": 5,
+   "pending": 5,
+   "label": "준비 완료 0/5"
+  },
+  "doc_states": [
+   {
+    "state": "need",
+    "label": "준비 필요"
+   },
+   {
+    "state": "ready",
+    "label": "준비 완료"
+   },
+   {
+    "state": "na",
+    "label": "해당 없음"
+   },
+   {
+    "state": "check",
+    "label": "기관 확인 필요"
+   }
+  ],
+  "privacy_note": "주민등록번호·신분증 사진·서류 자체는 앱에서 받지 않아요. 준비 상태만 저장해요."
+ },
+ "guardian_blocked": {
+  "target_key": "renew",
+  "title": "장기요양 인정 갱신",
+  "consent": {
+   "share_allowed": false,
+   "relation": null,
+   "scope": "basic",
+   "consent_at": null
+  },
+  "relations": [
+   "자녀",
+   "배우자",
+   "형제·자매",
+   "손자녀",
+   "친척",
+   "기타"
+  ],
+  "scopes": [
+   {
+    "key": "basic",
+    "label": "기본(지원 이름·기한·방법만)"
+   },
+   {
+    "key": "docs",
+    "label": "준비 서류 목록 포함"
+   },
+   {
+    "key": "health",
+    "label": "건강 관련 사유까지 포함(본인이 허락한 경우만)"
+   }
+  ],
+  "delivered_at": null,
+  "remind_on": null,
+  "internal": "[내부 확인] 최복남(D-1004) · 장기요양 인정 갱신\n보호자 공유 허락: 아니오 · 관계: - · 범위: basic\n서류: 준비 완료 0 / 준비 필요 3 / 기관 확인 필요 2\n- 확인 필요: 의사소견서 — 제출 대상·시기가 개인별로 달라 공단 안내를 따라야 함\n- 확인 필요: 대리인 관계 확인 서류(가족관계증명서 등) 또는 위임장 — 대리인 유형에 따라 필요한 서류가 달라 공단 확인 필요\n기한: 유효기간 만료 90일 전부터 30일 전까지 갱신 신청 — 만료일 2027-02-14(D-58)\n외부 발송은 요양보호사가 직접 공유를 선택한 경우에만 됩니다. 자동 발송 없음.",
+  "progress": {
+   "need": 3,
+   "ready": 0,
+   "na": 0,
+   "check": 2,
+   "total": 5,
+   "pending": 5,
+   "label": "준비 완료 0/5"
+  },
+  "auto_send": false,
+  "notice": "문자·카카오톡은 자동으로 보내지 않아요. 내용을 확인하고 직접 ‘공유’를 눌러야 보내져요.",
+  "read_aloud": null,
+  "message": null,
+  "detailed": null,
+  "blocked": "어르신이 보호자에게 알리는 것을 허락하셨는지 먼저 확인하세요. 허락 전에는 보호자용 안내문을 만들지 않아요."
+ },
+ "guardian_ok": {
+  "target_key": "renew",
+  "title": "장기요양 인정 갱신",
+  "consent": {
+   "share_allowed": true,
+   "relation": "자녀",
+   "scope": "docs",
+   "consent_at": "2026-12-18T08:30:00+09:00"
+  },
+  "relations": [
+   "자녀",
+   "배우자",
+   "형제·자매",
+   "손자녀",
+   "친척",
+   "기타"
+  ],
+  "scopes": [
+   {
+    "key": "basic",
+    "label": "기본(지원 이름·기한·방법만)"
+   },
+   {
+    "key": "docs",
+    "label": "준비 서류 목록 포함"
+   },
+   {
+    "key": "health",
+    "label": "건강 관련 사유까지 포함(본인이 허락한 경우만)"
+   }
+  ],
+  "delivered_at": null,
+  "remind_on": null,
+  "internal": "[내부 확인] 최복남(D-1004) · 장기요양 인정 갱신\n보호자 공유 허락: 예 · 관계: 자녀 · 범위: docs\n서류: 준비 완료 0 / 준비 필요 3 / 기관 확인 필요 2\n- 확인 필요: 의사소견서 — 제출 대상·시기가 개인별로 달라 공단 안내를 따라야 함\n- 확인 필요: 대리인 관계 확인 서류(가족관계증명서 등) 또는 위임장 — 대리인 유형에 따라 필요한 서류가 달라 공단 확인 필요\n기한: 유효기간 만료 90일 전부터 30일 전까지 갱신 신청 — 만료일 2027-02-14(D-58)\n외부 발송은 요양보호사가 직접 공유를 선택한 경우에만 됩니다. 자동 발송 없음.",
+  "progress": {
+   "need": 3,
+   "ready": 0,
+   "na": 0,
+   "check": 2,
+   "total": 5,
+   "pending": 5,
+   "label": "준비 완료 0/5"
+  },
+  "auto_send": false,
+  "notice": "문자·카카오톡은 자동으로 보내지 않아요. 내용을 확인하고 직접 ‘공유’를 눌러야 보내져요.",
+  "read_aloud": "안녕하세요. 방문요양 담당 요양보호사입니다. 어르신의 장기요양 인정 유효기간이 58일 남아 갱신 준비가 필요합니다. 신청 권장 마감일은 2027-01-15입니다. 준비할 서류는 5가지이고 지금 0가지가 준비됐습니다. 갱신 신청서 제출과 공단 직원의 방문 조사 때 함께 계셔 주시면 큰 도움이 됩니다. 문의는 국민건강보험공단 관할 지사(노인장기요양보험 운영센터)(국민건강보험공단 고객센터 ☎1577-1000)로 하시면 됩니다. 다음 방문 때 준비 상황을 다시 확인하겠습니다.",
+  "message": "[장기요양 인정 갱신 안내]\n어르신의 장기요양 인정 유효기간이 58일 남아 갱신 준비가 필요합니다.\n신청 권장 마감일은 2027-01-15입니다.\n준비 현황: 0/5 완료, 확인 필요 2건\n문의: 국민건강보험공단 관할 지사(노인장기요양보험 운영센터) 국민건강보험공단 고객센터 ☎1577-1000\n다음 방문 때 준비 상황을 다시 확인하겠습니다.",
+  "detailed": "■ 장기요양 인정 갱신\n어르신의 장기요양 인정 유효기간이 58일 남아 갱신 준비가 필요합니다.\n\n■ 신청 기한\n유효기간 만료 90일 전부터 30일 전까지 갱신 신청 — 만료일 2027-02-14(D-58)\n신청 권장 마감일은 2027-01-15입니다.\n\n■ 신청 장소·방법\n국민건강보험공단 관할 지사(노인장기요양보험 운영센터)\n공단 지사 방문, 우편·팩스, 또는 노인장기요양보험 누리집(인터넷) 신청. 신청 후 공단 직원의 방문 조사가 있어요.\n\n■ 준비 서류\n- 장기요양인정 갱신 신청서 (준비 필요)\n- 신청인 신분증 (준비 필요)\n- 의사소견서 (기관 확인 필요)\n- 대리인 신분증 (준비 필요)\n- 대리인 관계 확인 서류(가족관계증명서 등) 또는 위임장 (기관 확인 필요)\n\n■ 보호자께 부탁드릴 일\n갱신 신청서 제출과 공단 직원의 방문 조사 때 함께 계셔 주시면 큰 도움이 됩니다.\n\n■ 아직 확인되지 않은 사항\n- 의사소견서: 기관 확인 필요\n- 대리인 관계 확인 서류(가족관계증명서 등) 또는 위임장: 기관 확인 필요\n\n■ 문의처\n국민건강보험공단 고객센터 ☎1577-1000\n■ 정보 출처: 국민건강보험공단 노인장기요양보험, 노인장기요양보험법 시행령 제8조(장기요양인정의 갱신) (확인일 2026-12-19)\n\n■ 다음에 할 일\n다음 방문 때 준비 상황을 다시 확인하겠습니다."
+ },
+ "today_alerts": {
+  "today_kst": "2026-12-18",
+  "now_kst": "2026-12-18T08:30:00+09:00",
+  "demo_mode": true,
+  "visits": [
+   {
+    "visit_id": "v-20261218-kim-a",
+    "status": "scheduled",
+    "sched_start": "09:00",
+    "sched_end": "11:00",
+    "client": {
+     "id": "cl-kim",
+     "client_no": "D-1001",
+     "name": "김순자",
+     "age": 82,
+     "grade": "3등급",
+     "sido": "서울특별시",
+     "sigungu": "중구"
+    },
+    "support_count": 0,
+    "has_center_reply": true,
+    "required_count": 1,
+    "alerts": []
+   },
+   {
+    "visit_id": "v-20261218-lee-a",
+    "status": "scheduled",
+    "sched_start": "11:30",
+    "sched_end": "12:30",
+    "client": {
+     "id": "cl-lee",
+     "client_no": "D-1002",
+     "name": "이영희",
+     "age": 79,
+     "grade": "4등급",
+     "sido": "서울특별시",
+     "sigungu": "서대문구"
+    },
+    "support_count": 0,
+    "has_center_reply": false,
+    "required_count": 0,
+    "alerts": []
+   },
+   {
+    "visit_id": "v-20261218-park-a",
+    "status": "scheduled",
+    "sched_start": "13:00",
+    "sched_end": "14:00",
+    "client": {
+     "id": "cl-park",
+     "client_no": "D-1003",
+     "name": "박정숙",
+     "age": 85,
+     "grade": "2등급",
+     "sido": "서울특별시",
+     "sigungu": "마포구"
+    },
+    "support_count": 0,
+    "has_center_reply": false,
+    "required_count": 0,
+    "alerts": []
+   },
+   {
+    "visit_id": "v-20261218-choi-a",
+    "status": "scheduled",
+    "sched_start": "14:30",
+    "sched_end": "15:30",
+    "client": {
+     "id": "cl-choi",
+     "client_no": "D-1004",
+     "name": "최복남",
+     "age": 88,
+     "grade": "3등급",
+     "sido": "서울특별시",
+     "sigungu": "중구"
+    },
+    "support_count": 1,
+    "has_center_reply": false,
+    "required_count": 0,
+    "alerts": [
+     {
+      "kind": "renew",
+      "level": "warn",
+      "label": "갱신 D-58"
+     }
+    ]
+   },
+   {
+    "visit_id": "v-20261218-kim-b",
+    "status": "scheduled",
+    "sched_start": "16:00",
+    "sched_end": "17:00",
+    "client": {
+     "id": "cl-kim",
+     "client_no": "D-1001",
+     "name": "김순자",
+     "age": 82,
+     "grade": "3등급",
+     "sido": "서울특별시",
+     "sigungu": "중구"
+    },
+    "support_count": 0,
+    "has_center_reply": true,
+    "required_count": 1,
+    "alerts": []
+   }
+  ]
+ },
+ "bykey_receiving_lost": {
+  "case_id": "case-4250b9cd981742f1",
+  "status": "receiving",
+  "evidence_state": "lost",
+  "ctype": "application",
+  "accepted": false,
+  "status_label": "자료 전송 중 · 아직 접수되지 않음",
+  "next_action": "서버가 다시 시작되어 받은 자료가 지워졌어요. 유효시간 안에 같은 전송 번호로 다시 보내면 돼요.",
+  "retryable": true,
+  "evidence_note": "서버가 다시 시작되어 센터의 자료 사본이 지워졌어요.",
+  "receipt_label": null,
+  "received": [],
+  "missing": [
+   "consent_video",
+   "explanation_audio",
+   "form",
+   "signature"
+  ],
+  "content_hash": "18f85f5dcd94459a557a90cd86d4e2f32a35e6b8f442bc6ebefbe1b0f5e9fc41"
+ },
+ "bykey_reconfirm": {
+  "case_id": "case-1ccc236b856b4e61",
+  "status": "reconfirm_needed",
+  "evidence_state": "lost",
+  "ctype": "application",
+  "accepted": false,
+  "status_label": "센터 재확인 필요 · 자료 소실 또는 만료",
+  "next_action": "센터가 어르신께 직접 다시 확인해요. 필요하면 설명·녹화를 처음부터 다시 진행하세요.",
+  "retryable": false,
+  "evidence_note": "서버가 다시 시작되어 센터의 자료 사본이 지워졌어요.",
+  "receipt_label": null,
+  "received": [],
+  "missing": [],
+  "content_hash": "74f76e7aa32c9d79d9b58ceb4c40343331b5711d7e44bb3168873853da7582ce"
+ },
+ "part_pending": {
+  "case_id": "case-ab54ae902dc4441f",
+  "status": "pending",
+  "evidence_state": "held",
+  "ctype": "application",
+  "accepted": true,
+  "status_label": "센터 접수 완료 · 기관 미제출",
+  "next_action": "센터 검토를 기다리세요. 회신은 다음 방문 시작 때 알려 드려요.",
+  "retryable": false,
+  "evidence_note": "",
+  "receipt_label": "센터 접수 완료 · 기관 미제출",
+  "received": [
+   "consent_video",
+   "explanation_audio",
+   "form",
+   "signature"
+  ],
+  "missing": [],
+  "duplicate": false
+ }
+}
