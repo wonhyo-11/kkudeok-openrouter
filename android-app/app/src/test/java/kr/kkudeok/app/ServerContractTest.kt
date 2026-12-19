@@ -20,6 +20,8 @@ class ServerContractTest {
 
     @Test fun loginCenterIdIsString() {
         val r = all("login", LoginResponse.serializer()).single()
+        // Never commit session credentials copied from a test server.
+        assertTrue("Replace captured tokens with DEMO_ONLY", r.token == "DEMO_ONLY")
         assertEquals("ct-1", r.centerId)
         assertEquals("caregiver", r.role)
     }
