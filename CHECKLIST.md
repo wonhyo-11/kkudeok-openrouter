@@ -1,9 +1,9 @@
 # CHECKLIST
 
-최종 갱신: 2026-12-19 (KST). 요구사항 원문은 `docs/REQUIREMENTS.md`에 있습니다.
+2026-12-20 공개본에서 백엔드 모의 검사, Android JVM 테스트, 디버그 APK 빌드를 재검증했다. 실기기와 외부 API 관련 항목은 기존 검증 범위를 유지했다. 요구사항 원문은 `docs/REQUIREMENTS.md`에 있습니다.
 
 검증 구분: **실제 확인** / **모의 확인**(외부 경계만 모의) / **미검증** / **실패**
-테스트 경로: `backend/tests/*.py` (pytest 55개), `android-app/app/src/test/java/kr/kkudeok/app/LogicTest.kt` (JVM 18개: MinutesTest·LocalRulesTest·OutboxTest·ConsentRulesTest·WelfareJsonTest·ServerContractTest)
+검사 위치는 [백엔드 테스트](backend/tests) 128건과 [Android JVM 테스트](android-app/app/src/test/java/kr/kkudeok/app) 27건이다.
 
 ## 0. 최종 판정 요약
 
@@ -17,8 +17,8 @@
 | 녹화 파일 재생(소리·동의·서명 중간 프레임·완료 프레임) | **미검증** | 실기기 필요. OverlayEffect(PREVIEW·VIDEO_CAPTURE) 합성 코드는 구현함. 센터 재생 경로(복호화·no-store)는 모의 바이트로 확인 |
 | 실물 NFC | **미검증** | NfcAdapter 리더 모드와 테스트 태그 등록 API는 구현함. 서버 검증 로직은 실제 확인 |
 | 전·후면 동시 촬영 | 구현 · 실기기 **미검증** | CameraX 1.5.1 `ConcurrentCamera`+`CompositionSettings`: 같은 UseCaseGroup(Preview·VideoCapture·OverlayEffect)을 전·후면에 묶어 메인+PIP 한 영상으로 녹화하고, 동의 문구·서명 획·완료 표시는 합성 영상 위에 그림. 미지원·연결 실패 시 단일 카메라로 전환, `camera_mode`=dual/single 전송 |
-| 백엔드 자동 검사 | **모의 확인** 55/55 통과 | `tests/run_all_checks.py` |
-| Android 단위 테스트 | **실제 확인** 18/18 통과 | `testDebugUnitTest` (ServerContractTest: 백엔드 실제 응답을 엄격 디코딩 — `center_id` 문자열 등) |
+| 백엔드 자동 검사 | **모의 확인** 128/128 통과 | `tests/run_all_checks.py` |
+| Android 단위 테스트 | **실제 확인** 27/27 통과 | `testDebugUnitTest` (ServerContractTest: 백엔드 실제 응답을 엄격 디코딩 — `center_id` 문자열 등) |
 
 ## 1. 요구사항별
 

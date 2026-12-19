@@ -39,3 +39,9 @@ captures/
 evidence/
 signatures/
 docs/live-check-result.json
+
+# Only Kotlin sources in this package belong in version control.
+!/android-app/app/src/main/java/kr/kkudeok/app/data/
+/android-app/app/src/main/java/kr/kkudeok/app/data/*
+!/android-app/app/src/main/java/kr/kkudeok/app/data/*.kt
+/android-app/.kotlin/
